@@ -1,0 +1,25 @@
+# Core
+python-dotenv
+uuid
+
+# Computer Vision / ML
+opencv-python
+ultralytics
+numpy
+
+# FastAPI + Server
+fastapi
+uvicorn
+
+# WebRTC / Video
+aiortc
+av
+
+# Database
+mysql-connector-python
+
+# AWS S3
+boto3
+
+# Async utilities (FastAPI dependency chain)
+asyncio
